@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sanjuanshoreexcursion.com/sitemap.xml

@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "san-juan-shore-excursion",
+  "compatibility_date": "2026-06-05",
+  "observability": { "enabled": true },
+  "assets": { "directory": "." },
+  "routes": [
+    {
+      "pattern": "sanjuanshoreexcursion.com",
+      "custom_domain": true
+    }
+  ]
+}
